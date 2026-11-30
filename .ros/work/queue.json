@@ -1397,6 +1397,30 @@
       },
       "source": "manual",
       "sourceReference": null
+    },
+    {
+      "id": "WI-0058",
+      "title": "Summa 15a: property and invariant tests, failure injection and v0.2 scenario tests (SUM3-042, SUM3-043, SUM2-032)",
+      "description": "Split from WI-0031 (whose export, escape hatch and precedence parts remain). Property tests over the accounting invariants with FsCheck; failure injection at the Arca port (write failures, conflicts, partial writes, network faults); the v0.2 required scenarios.",
+      "tags": [
+        "summa",
+        "quality"
+      ],
+      "priority": "medium",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-11-29T09:12:38Z",
+      "updatedAt": "2026-11-29T09:12:38Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
     }
   ]
 }
