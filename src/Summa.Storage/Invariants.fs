@@ -27,8 +27,8 @@ let private entryRules (ledger: Ledger) =
     [ for KeyValue(id, e) in ledger.Entries do
           match e.Lines |> List.map (fun l -> (amountOf l.Side).Currency) |> List.distinct with
           | [ currency ] ->
-              let debits, credits = totals currency e.Lines
-              if debits <> credits then violation "posted-entry-balances" id $"debits {debits} and credits {credits} differ"
+              let debits, credits = exactTotals e.Lines
+              if debits <> credits then violation "posted-entry-balances" id $"debits {debits} and credits {credits} minor units of {currency} differ"
           | [] -> violation "posted-entry-balances" id "the entry has no lines"
           | _ -> violation "posted-entry-balances" id "the entry mixes currencies"
 

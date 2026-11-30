@@ -1,0 +1,1 @@
+module Summa.Storage.Tests.ReceivablePropertyTests

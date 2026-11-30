@@ -163,6 +163,9 @@ type Problem =
     | DuplicateAccountCode of code: string
     | ReopenRequiresPrivilege
     | IdempotencyKeyReused of key: string
+    /// A total of the entry's debits or credits does not fit in 64-bit
+    /// minor units, so it cannot be held exactly (SUM3-042).
+    | AmountOutOfRange
 
 type Ledger =
     { Accounts: Map<string, Account>
@@ -245,6 +248,18 @@ let totals (currency: string) (lines: Line list) =
     let credits = lines |> List.choose (fun l -> match l.Side with Credit m -> Some m | _ -> None) |> sum currency
     debits, credits
 
+/// The exact totals of a set of lines, (debits, credits), in arbitrary
+/// precision: 64-bit sums wrap, so a balance check made on them could pass
+/// an unbalanced entry (SUM3-042).
+let exactTotals (lines: Line list) =
+    lines
+    |> List.fold
+        (fun (debits: bigint, credits: bigint) l ->
+            match l.Side with
+            | Debit m -> debits + bigint m.Minor, credits
+            | Credit m -> debits, credits + bigint m.Minor)
+        (0I, 0I)
+
 /// Every reason a draft cannot be posted, in a stable order.
 let validate (ledger: Ledger) (draft: EntryDraft) : Problem list =
     let currencies = draft.Lines |> List.map (fun l -> (amount l.Side).Currency) |> List.distinct
@@ -259,8 +274,14 @@ let validate (ledger: Ledger) (draft: EntryDraft) : Problem list =
           | Some a when not a.Active -> InactiveAccount line.AccountId
           | Some _ -> ()
       if currencies.Length = 1 then
-          let debits, credits = totals currencies.Head draft.Lines
-          if debits <> credits then Unbalanced(debits, credits)
+          let exactDebits, exactCredits = exactTotals draft.Lines
+          let largest = bigint Int64.MaxValue
+
+          if exactDebits > largest || exactCredits > largest then
+              AmountOutOfRange
+          elif exactDebits <> exactCredits then
+              let debits, credits = totals currencies.Head draft.Lines
+              Unbalanced(debits, credits)
       match periodState ledger draft.Date with
       | Open -> ()
       | Closed
