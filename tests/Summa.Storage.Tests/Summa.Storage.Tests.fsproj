@@ -30,6 +30,7 @@
     <Compile Include="LedgerPropertyTests.fs" />
     <Compile Include="ReceivablePropertyTests.fs" />
     <Compile Include="FailureInjectionTests.fs" />
+    <Compile Include="ScenarioTests.fs" />
   </ItemGroup>
 
   <ItemGroup>

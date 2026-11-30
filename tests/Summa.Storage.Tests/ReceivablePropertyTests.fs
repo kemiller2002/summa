@@ -139,8 +139,10 @@ let private resolve (n: int) (step: Op) (r: Receivables) : (Receivables -> Resul
 let private total (amounts: Money list) = amounts |> List.sumBy _.Minor
 let private bal (r: Receivables) (account: string) = (balance r.Books.Ledger "USD" (DateOnly(2027, 1, 1)) account).Minor
 
-/// Every receivables invariant SUM3-042 names, and the ledger's agreement with the records.
-let sound (r: Receivables) =
+/// Every receivables invariant SUM3-042 names, and the ledger's agreement
+/// with the records; `otherCash` is cash moved by entries outside
+/// receivables (expenses, opening balances).
+let soundWith (otherCash: int64) (r: Receivables) =
     match Invariants.check r with
     | [] -> ()
     | violations -> failwith $"%A{violations}"
@@ -171,8 +173,10 @@ let sound (r: Receivables) =
 
     let live = liveAllocations r |> List.map _.Amount |> total
     let credited = r.Credits |> Map.toList |> List.filter (fun (_, c) -> not (r.Reversals.ContainsKey c.SourcePaymentId)) |> List.map (snd >> _.Amount) |> total
-    let cash = live + credited + (r.Deposits |> Map.toList |> List.map (snd >> _.Amount) |> total) - (r.Refunds |> Map.toList |> List.map (snd >> _.Amount) |> total)
+    let cash = otherCash + live + credited + (r.Deposits |> Map.toList |> List.map (snd >> _.Amount) |> total) - (r.Refunds |> Map.toList |> List.map (snd >> _.Amount) |> total)
     if cashHeld <> cash then failwith $"cash is {cashHeld} but receipts less refunds are {cash}"
+
+let sound (r: Receivables) = soundWith 0L r
 
 /// Runs the steps, retrying each once, checking soundness after every one.
 let private run (start: Receivables, steps: Op list) =
