@@ -4,7 +4,7 @@
   "repository": "summa",
   "actor": "anthropic/claude-code",
   "startedAt": "2026-09-14T07:34:52.559Z",
-  "updatedAt": "2026-11-29T09:12:38Z",
+  "updatedAt": "2026-11-30T07:03:01Z",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -2684,10 +2684,27 @@
     {
       "id": "WI-0058",
       "type": "task",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-11-29T09:12:38Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "tests",
+          "path": "tests/Summa.Storage.Tests/ReceivablePropertyTests.fs"
+        },
+        {
+          "type": "tests",
+          "path": "tests/Summa.Storage.Tests/FailureInjectionTests.fs"
+        },
+        {
+          "type": "tests",
+          "path": "tests/Summa.Storage.Tests/ScenarioTests.fs"
+        },
+        {
+          "type": "implementation",
+          "path": "src/Summa.Storage/Invariants.fs"
+        }
+      ],
+      "updatedAt": "2026-11-30T07:03:01Z",
       "telemetryExecutionIds": [
         "EXE-20261129T091239383Z-464b4481"
       ],
@@ -2710,7 +2727,9 @@
           "status": "verified",
           "mechanism": "git-remote-observation"
         }
-      }
+      },
+      "completedAt": "2026-11-30T07:03:01Z",
+      "conclusion": "SUM3-042, SUM3-043 and SUM2-032 proven; 3 defects fixed; dotnet 707/707"
     }
   ]
 }
