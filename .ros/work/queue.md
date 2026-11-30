@@ -65,3 +65,10 @@
 | WI-0050 | Summa: adopt echelon-current 1.19.0 (Arca 0.5.0): batched read-cache save and pinned reads without a ref fetch | complete | summa, arca, performance | medium |
 | WI-0051 | Summa: local books encrypted at rest in the browser (SUM3-024 remainder) | captured | summa, security, encryption | medium |
 | WI-0052 | Summa: adopt Forma and Folio through Conditor 0.9.0 (step 1: echelon-current 1.19.0, step 2: 1.20.0) | complete | summa, foundations, forma, folio | medium |
+| WI-0053 | Upgrade Aegis 1.0.0 -> 2.0.0 (echelon-current 1.40.0) | complete |  | medium |
+| WI-0054 | Aegis 2.x capture hangs the browser on a fault: record faults without Async.RunSynchronously in the WASM boundary | complete |  | medium |
+| WI-0055 | Upgrade Aegis 2.0.1 -> 2.0.2 (detached capture no longer blocks) | complete |  | medium |
+| WI-0056 | Upgrade to echelon-current 1.42.0 (praxis 3.25.0, ordo 1.20.0, Arca 0.7.0, Forma 1.0.1, Folio 0.4.1, Limen 0.9.1) | complete |  | medium |
+| WI-0057 | Upgrade to echelon-current 1.43.0 (Praxis 3.26.0, Arca 0.7.1) | complete |  | medium |
+| WI-0058 | Summa 15a: property and invariant tests, failure injection and v0.2 scenario tests (SUM3-042, SUM3-043, SUM2-032) | complete | summa, quality | medium |
+| WI-0059 | Summa 15b: requirement precedence evaluation (SUM0-050) | complete | summa, quality | medium |

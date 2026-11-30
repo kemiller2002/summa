@@ -4,7 +4,7 @@
   "repository": "summa",
   "actor": "anthropic/claude-code",
   "startedAt": "2026-09-14T07:34:52.559Z",
-  "updatedAt": "2026-10-18T12:30:58.000Z",
+  "updatedAt": "2026-11-30T07:13:57.0000000\u002B00:00",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -813,7 +813,7 @@
         },
         "remoteBranch": "chore/ordo-1.5.0",
         "remoteCommit": "58430a7029e881446db9da9a903fae6985e9ec8a",
-        "summary": "conditor upgrade --current to echelon-current 1.2.0 (Ordo 1.4.2 -> 1.5.0) committed and pushed; local checks passed",
+        "summary": "conditor upgrade --current to echelon-current 1.2.0 (Ordo 1.4.2 -\u003E 1.5.0) committed and pushed; local checks passed",
         "nextAction": "Open the PR, get CI green and merge",
         "verification": {
           "status": "verified",
@@ -1594,7 +1594,7 @@
         },
         "remoteBranch": "feat/wi-0030-slice5",
         "remoteCommit": "46c0f3bd0473af782c2cc6b9266bb6e240689158",
-        "summary": "Slice 5: work queue, follow-up, payments inbox and CPA workspace; the application's screens are complete",
+        "summary": "Slice 5: work queue, follow-up, payments inbox and CPA workspace; the application\u0027s screens are complete",
         "nextAction": "Complete WI-0030; WI-0044 carries the v0.4 requirements still open",
         "verification": {
           "status": "verified",
@@ -1700,8 +1700,8 @@
         },
         "remoteBranch": "feat/wi-0041-app-links",
         "remoteCommit": "1984b3f623f39853d87d26f0b643c0b5d09aac6c",
-        "summary": "Route model, inventory and requirements merged (#43); deep links wired into the accounting application's screens with browser tests",
-        "nextAction": "Complete WI-0041; WI-0043 carries deep links for WI-0030's new screens and for sign-in",
+        "summary": "Route model, inventory and requirements merged (#43); deep links wired into the accounting application\u0027s screens with browser tests",
+        "nextAction": "Complete WI-0041; WI-0043 carries deep links for WI-0030\u0027s new screens and for sign-in",
         "verification": {
           "status": "verified",
           "mechanism": "git-remote-observation"
@@ -1875,7 +1875,7 @@
         },
         "remoteBranch": "feat/wi-0035-sign-in",
         "remoteCommit": "eccab4d44ef0262ad419d0f68f177c347d1d4b2f",
-        "summary": "Sign-in through Fides' client over Limen requests: engine states, summa.host pack, actor github:<id>, token provider for Arca (DF-SUMMA-2026-0013)",
+        "summary": "Sign-in through Fides\u0027 client over Limen requests: engine states, summa.host pack, actor github:\u003Cid\u003E, token provider for Arca (DF-SUMMA-2026-0013)",
         "nextAction": "Complete WI-0035 after CI; then WI-0043 carries the return target across the GitHub round trip",
         "verification": {
           "status": "verified",
@@ -2325,7 +2325,7 @@
         "EXE-20261013T092158480Z-a1b3e67c"
       ],
       "completedAt": "2026-10-13T09:24:09Z",
-      "conclusion": "Books founded on GitHub start with their chart as the organization's own records (DF-SUMMA-2026-0024); escaped from WI-0037 (PR #53). Red first: the end-to-end test failed at 'account 1000' with the old founding. 501 .NET tests pass; the browser end-to-end test runs in CI."
+      "conclusion": "Books founded on GitHub start with their chart as the organization\u0027s own records (DF-SUMMA-2026-0024); escaped from WI-0037 (PR #53). Red first: the end-to-end test failed at \u0027account 1000\u0027 with the old founding. 501 .NET tests pass; the browser end-to-end test runs in CI."
     },
     {
       "id": "WI-0049",
@@ -2347,7 +2347,7 @@
         "EXE-20261013T105534706Z-8256bebc"
       ],
       "completedAt": "2026-10-13T10:58:43Z",
-      "conclusion": "Index of measurement baseline sources: Praxis records, telemetry, PR and CI history, capability adoption commits (each verified to exist), and what is missing; a test keeps it in step with Conditor's selection. Research was done 09:25-10:00Z while PRs #67 and #68 ran CI, overlapping WI-0048/WI-0029."
+      "conclusion": "Index of measurement baseline sources: Praxis records, telemetry, PR and CI history, capability adoption commits (each verified to exist), and what is missing; a test keeps it in step with Conditor\u0027s selection. Research was done 09:25-10:00Z while PRs #67 and #68 ran CI, overlapping WI-0048/WI-0029."
     },
     {
       "id": "WI-0050",
@@ -2526,6 +2526,306 @@
         }
       },
       "completedAt": "2026-10-18T12:30:58.000Z"
+    },
+    {
+      "id": "WI-0053",
+      "type": "task",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "Directory.Packages.props"
+        },
+        {
+          "type": "tests",
+          "path": "tests/Summa.Web.Tests/FoundationsConformanceTests.fs"
+        }
+      ],
+      "updatedAt": "2026-11-25T13:05:00.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261125T123208089Z-3f0bde01"
+      ],
+      "latestCheckpoint": {
+        "id": "4b8bdd70fa696d567a556b91",
+        "recordedAt": "2026-11-25T13:04:58.000Z",
+        "executionId": "EXE-20261125T123208089Z-3f0bde01",
+        "repository": "summa",
+        "branch": "claude/vigila-implementation-jdeps1",
+        "commit": "c764925efbab73935a7b79a5de45003094bf4a6f",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/summa"
+        },
+        "remoteBranch": "claude/vigila-implementation-jdeps1",
+        "remoteCommit": "c764925efbab73935a7b79a5de45003094bf4a6f",
+        "summary": "Aegis pin and foundations.json retargeted to 2.0.1 and pushed; build clean, 667 tests passed, foundations verify passed",
+        "nextAction": "Complete WI-0053, rebuild registry, validate, push Praxis state",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "blockReason": "Waiting on Aegis 2.0.1: Aegis 2.0.0 requires FSharp.Core \u003E= 11.0.101, causing NU1109 restore failure",
+      "completedAt": "2026-11-25T13:05:00.000Z",
+      "conclusion": "Aegis pin and foundations.json retargeted to 2.0.1 and pushed; build clean, 667 tests passed, foundations verify passed"
+    },
+    {
+      "id": "WI-0054",
+      "type": "task",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "src/Summa.Web.Application/Boundary.fs"
+        },
+        {
+          "type": "tests",
+          "path": "tests/browser/backlog.spec.js"
+        }
+      ],
+      "updatedAt": "2026-11-25T13:35:48.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261125T133544462Z-cee5a7c9"
+      ],
+      "latestCheckpoint": {
+        "id": "d8c3f5eed06880e56faaa020",
+        "recordedAt": "2026-11-25T13:35:47.000Z",
+        "executionId": "EXE-20261125T133544462Z-cee5a7c9",
+        "repository": "summa",
+        "branch": "claude/vigila-implementation-jdeps1",
+        "commit": "3d574346e324370c73fe0c5c2f72a51a285f0e14",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/summa"
+        },
+        "remoteBranch": "claude/vigila-implementation-jdeps1",
+        "remoteCommit": "3d574346e324370c73fe0c5c2f72a51a285f0e14",
+        "summary": "Boundary.capture runs the step outside async and records failures via captureAsync started immediately; no browser hang; 667 dotnet tests and 63 Playwright tests pass",
+        "nextAction": "Complete WI-0054, rebuild registry, validate, push Praxis state",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-11-25T13:35:48.000Z",
+      "conclusion": "Boundary.capture runs the step outside async and records failures via captureAsync started immediately; no browser hang; 667 dotnet tests and 63 Playwright tests pass"
+    },
+    {
+      "id": "WI-0055",
+      "type": "task",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "Directory.Packages.props"
+        },
+        {
+          "type": "tests",
+          "path": "tests/Summa.Web.Tests/FoundationsConformanceTests.fs"
+        }
+      ],
+      "updatedAt": "2026-11-25T16:28:31Z",
+      "telemetryExecutionIds": [
+        "EXE-20261125T155613226Z-fb22c243"
+      ],
+      "latestCheckpoint": {
+        "id": "3b8f9b7930993163ee58fa8d",
+        "recordedAt": "2026-11-25T16:28:30Z",
+        "executionId": "EXE-20261125T155613226Z-fb22c243",
+        "repository": "summa",
+        "branch": "claude/vigila-implementation-jdeps1",
+        "commit": "bf541ee599359834aa31667c2e081001f0e57f59",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/summa"
+        },
+        "remoteBranch": "claude/vigila-implementation-jdeps1",
+        "remoteCommit": "bf541ee599359834aa31667c2e081001f0e57f59",
+        "summary": "Aegis pinned to 2.0.2 with conformance tests; Boundary workaround kept; .NET, color, Limen and browser suites pass",
+        "nextAction": "Complete WI-0055, rebuild registry, validate, push Praxis state",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-11-25T16:28:31Z"
+    },
+    {
+      "id": "WI-0056",
+      "type": "task",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "src/Summa.Web.Application/Store.fs"
+        },
+        {
+          "type": "tests",
+          "path": "tests/Summa.Web.Tests/StoreTests.fs"
+        }
+      ],
+      "updatedAt": "2026-11-25T18:44:42Z",
+      "telemetryExecutionIds": [
+        "EXE-20261125T181850842Z-1070c86b"
+      ],
+      "latestCheckpoint": {
+        "id": "28beb03eec8d60ceeb1361bc",
+        "recordedAt": "2026-11-25T18:44:40Z",
+        "executionId": "EXE-20261125T181850842Z-1070c86b",
+        "repository": "summa",
+        "branch": "claude/vigila-implementation-jdeps1",
+        "commit": "df578b4d41e549c36d6b8a10c068ba8eac53569c",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/summa"
+        },
+        "remoteBranch": "claude/vigila-implementation-jdeps1",
+        "remoteCommit": "df578b4d41e549c36d6b8a10c068ba8eac53569c",
+        "summary": "echelon-current 1.42.0 applied by Conditor 0.10.29; Forma 1.0 namespace and Arca 0.7 migrations done; build, 667 .NET tests, color contract, Limen verify, wasm, 63 browser tests pass locally",
+        "nextAction": "Open the draft PR and watch CI",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-11-25T18:44:42Z"
+    },
+    {
+      "id": "WI-0057",
+      "type": "task",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "Directory.Packages.props"
+        },
+        {
+          "type": "tests",
+          "path": "tests/Summa.Tests/BaselineSourcesTests.fs"
+        }
+      ],
+      "updatedAt": "2026-11-26T01:00:11Z",
+      "telemetryExecutionIds": [
+        "EXE-20261126T004629162Z-0db0a9e2"
+      ],
+      "latestCheckpoint": {
+        "id": "d0a397b33055a5d657dcc620",
+        "recordedAt": "2026-11-26T01:00:09Z",
+        "executionId": "EXE-20261126T004629162Z-0db0a9e2",
+        "repository": "summa",
+        "branch": "claude/vigila-implementation-jdeps1",
+        "commit": "08e9e4444f0d3808443ce67dc370affcfba70ffb",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/summa"
+        },
+        "remoteBranch": "claude/vigila-implementation-jdeps1",
+        "remoteCommit": "08e9e4444f0d3808443ce67dc370affcfba70ffb",
+        "summary": "Conditor upgrade --current to 1.43.0 applied; dotnet 667/667, playwright 63/63",
+        "nextAction": "Complete WI-0057 and open draft PR",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-11-26T01:00:11Z"
+    },
+    {
+      "id": "WI-0058",
+      "type": "task",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "tests",
+          "path": "tests/Summa.Storage.Tests/ReceivablePropertyTests.fs"
+        },
+        {
+          "type": "tests",
+          "path": "tests/Summa.Storage.Tests/FailureInjectionTests.fs"
+        },
+        {
+          "type": "tests",
+          "path": "tests/Summa.Storage.Tests/ScenarioTests.fs"
+        },
+        {
+          "type": "implementation",
+          "path": "src/Summa.Storage/Invariants.fs"
+        }
+      ],
+      "updatedAt": "2026-11-30T07:03:01Z",
+      "telemetryExecutionIds": [
+        "EXE-20261129T091239383Z-464b4481"
+      ],
+      "latestCheckpoint": {
+        "id": "a082d15e2b7f3f91a9612f64",
+        "recordedAt": "2026-11-30T06:55:55Z",
+        "executionId": "EXE-20261129T091239383Z-464b4481",
+        "repository": "summa",
+        "branch": "claude/summa-sum3-property-failure-tests",
+        "commit": "c418e543340a1fd15531c05718c24085bed061bb",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/summa"
+        },
+        "remoteBranch": "claude/summa-sum3-property-failure-tests",
+        "remoteCommit": "c418e543340a1fd15531c05718c24085bed061bb",
+        "summary": "SUM3-042 properties and SUM3-043 failure injection committed and pushed; 3 defects fixed; dotnet 687/687",
+        "nextAction": "SUM2-032 scenario tests, gap analysis, CURRENT-STATE/HANDOFF, draft PR",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-11-30T07:03:01Z",
+      "conclusion": "SUM3-042, SUM3-043 and SUM2-032 proven; 3 defects fixed; dotnet 707/707"
+    },
+    {
+      "id": "WI-0059",
+      "type": "task",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "src/Summa.Ledger/Precedence.fs"
+        },
+        {
+          "type": "tests",
+          "path": "tests/Summa.Tests/PrecedenceTests.fs"
+        }
+      ],
+      "updatedAt": "2026-11-30T07:13:57Z",
+      "telemetryExecutionIds": [
+        "EXE-20261130T071124141Z-199a37f7"
+      ],
+      "latestCheckpoint": {
+        "id": "1041a7b869ec6863ed8d0381",
+        "recordedAt": "2026-11-30T07:13:57Z",
+        "executionId": "EXE-20261130T071124141Z-199a37f7",
+        "repository": "summa",
+        "branch": "claude/summa-sum0-050",
+        "commit": "3941cf994745159167844227d1267a469d0f94fe",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/summa"
+        },
+        "remoteBranch": "claude/summa-sum0-050",
+        "remoteCommit": "3941cf994745159167844227d1267a469d0f94fe",
+        "summary": "Precedence.fs and PrecedenceTests added; docs updated; 716 tests pass",
+        "nextAction": "Complete WI-0059, open draft PR",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-11-30T07:13:57Z",
+      "conclusion": "SUM0-050 implemented as pure F# Summa.Ledger.Precedence with 9 tests; gap analysis 196 tested, 39 partial, 0 missing."
     }
   ]
 }

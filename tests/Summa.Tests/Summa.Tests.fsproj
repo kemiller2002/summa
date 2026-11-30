@@ -36,6 +36,7 @@
     <Compile Include="RecurringTests.fs" />
     <Compile Include="InvoiceCommandsTests.fs" />
     <Compile Include="AuthorizeCleanTests.fs" />
+    <Compile Include="PrecedenceTests.fs" />
   </ItemGroup>
 
   <ItemGroup>

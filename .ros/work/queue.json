@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "repository": "summa",
-  "nextSeq": 47,
+  "nextSeq": 60,
   "items": [
     {
       "id": "WI-0001",
@@ -744,7 +744,7 @@
     {
       "id": "WI-0031",
       "title": "Summa 15: data export and escape hatch, v0.2 scenario tests, property, invariant and failure-injection tests (SUM1-020, SUM2-032, SUM3-042, SUM3-043, SUM0-001, SUM0-050)",
-      "description": "Depends on WI-0022, WI-0027 and WI-0029. Includes a verification that Requirement Set 0 precedence (SUM0-050) holds across the later sets.",
+      "description": "Depends on WI-0022, WI-0027 and WI-0029. Includes a verification that Requirement Set 0 precedence (SUM0-050) holds across the later sets. SUM2-032, SUM3-042 and SUM3-043 were split out to WI-0058 and proven there; the export and escape hatch (SUM1-020), SUM0-001 and SUM0-050 remain.",
       "tags": [
         "summa",
         "order:15",
@@ -754,7 +754,7 @@
       "status": "captured",
       "attachments": [],
       "createdAt": "2026-10-08T07:46:07.151Z",
-      "updatedAt": "2026-10-08T07:46:07.151Z",
+      "updatedAt": "2026-11-30T07:03:01Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -1292,6 +1292,159 @@
       },
       "source": "github-issue",
       "sourceReference": "https://github.com/kemiller2002/summa/issues/110"
+    },
+    {
+      "id": "WI-0053",
+      "title": "Upgrade Aegis 1.0.0 -> 2.0.0 (echelon-current 1.40.0)",
+      "description": null,
+      "tags": [],
+      "priority": "medium",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-11-25T12:31:59.704Z",
+      "updatedAt": "2026-11-25T13:05:00.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0054",
+      "title": "Aegis 2.x capture hangs the browser on a fault: record faults without Async.RunSynchronously in the WASM boundary",
+      "description": null,
+      "tags": [],
+      "priority": "medium",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-11-25T13:35:32.727Z",
+      "updatedAt": "2026-11-25T13:35:48.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0055",
+      "title": "Upgrade Aegis 2.0.1 -> 2.0.2 (detached capture no longer blocks)",
+      "description": null,
+      "tags": [],
+      "priority": "medium",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-11-25T15:56:07.021Z",
+      "updatedAt": "2026-11-25T16:28:31Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0056",
+      "title": "Upgrade to echelon-current 1.42.0 (praxis 3.25.0, ordo 1.20.0, Arca 0.7.0, Forma 1.0.1, Folio 0.4.1, Limen 0.9.1)",
+      "description": null,
+      "tags": [],
+      "priority": "medium",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-11-25T18:18:43.128Z",
+      "updatedAt": "2026-11-25T18:44:42Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0057",
+      "title": "Upgrade to echelon-current 1.43.0 (Praxis 3.26.0, Arca 0.7.1)",
+      "description": null,
+      "tags": [],
+      "priority": "medium",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-11-26T00:46:20.839Z",
+      "updatedAt": "2026-11-26T01:00:11Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0058",
+      "title": "Summa 15a: property and invariant tests, failure injection and v0.2 scenario tests (SUM3-042, SUM3-043, SUM2-032)",
+      "description": "Split from WI-0031 (whose export, escape hatch and precedence parts remain). Property tests over the accounting invariants with FsCheck; failure injection at the Arca port (write failures, conflicts, partial writes, network faults); the v0.2 required scenarios.",
+      "tags": [
+        "summa",
+        "quality"
+      ],
+      "priority": "medium",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-11-29T09:12:38Z",
+      "updatedAt": "2026-11-30T07:03:01Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0059",
+      "title": "Summa 15b: requirement precedence evaluation (SUM0-050)",
+      "description": "Split from WI-0031: Set 0 section 0.50 requirement precedence as a pure F# evaluator with positive and negative tests.",
+      "tags": [
+        "summa",
+        "quality"
+      ],
+      "priority": "medium",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-11-30T07:11:20Z",
+      "updatedAt": "2026-11-30T07:13:57Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
     }
   ]
 }
