@@ -10,7 +10,10 @@ Echelon foundation stack, under Praxis.
 - See [`context/CURRENT-STATE.md`](context/CURRENT-STATE.md) and
   [`context/ARCHITECTURE.md`](context/ARCHITECTURE.md). Coverage is in
   [`docs/requirements/implementation-gap-analysis.md`](docs/requirements/implementation-gap-analysis.md):
-  195 tested, 39 partial, 1 missing of 235.
+  195 tested, 40 partial, 0 missing of 235.
+- WI-0059 (2026-11-30): SUM0-050 requirement precedence as the pure F#
+  `Summa.Ledger.Precedence` (`PrecedenceTests`, 9 tests). It reports a conflict
+  and stops; it does not infer which constraints a requirement violates.
 - WI-0058 (2026-11-30): property tests (`LedgerPropertyTests`,
   `ReceivablePropertyTests`), failure injection (`FailureInjectionTests`) and
   the v0.2 scenarios (`ScenarioTests`) in `tests/Summa.Storage.Tests`, using
@@ -23,7 +26,7 @@ Echelon foundation stack, under Praxis.
 
 ## Next action
 
-WI-0031 remainder (export and escape hatch, SUM1-020, SUM0-001, SUM0-050),
+WI-0031 remainder (export and escape hatch, SUM1-020, SUM0-001),
 then WI-0029, WI-0044, WI-0051 and the live check WI-0036.
 
 ## Validation

@@ -35,6 +35,7 @@
     <Compile Include="Management.fs" />
     <Compile Include="Periods.fs" />
     <Compile Include="InvoiceCommands.fs" />
+    <Compile Include="Precedence.fs" />
   </ItemGroup>
 
   <ItemGroup>
