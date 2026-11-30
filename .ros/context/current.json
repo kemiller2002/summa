@@ -4,7 +4,7 @@
   "repository": "summa",
   "actor": "anthropic/claude-code",
   "startedAt": "2026-09-14T07:34:52.559Z",
-  "updatedAt": "2026-11-26T01:00:11Z",
+  "updatedAt": "2026-11-30T07:03:01Z",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -2680,6 +2680,56 @@
         }
       },
       "completedAt": "2026-11-26T01:00:11Z"
+    },
+    {
+      "id": "WI-0058",
+      "type": "task",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "tests",
+          "path": "tests/Summa.Storage.Tests/ReceivablePropertyTests.fs"
+        },
+        {
+          "type": "tests",
+          "path": "tests/Summa.Storage.Tests/FailureInjectionTests.fs"
+        },
+        {
+          "type": "tests",
+          "path": "tests/Summa.Storage.Tests/ScenarioTests.fs"
+        },
+        {
+          "type": "implementation",
+          "path": "src/Summa.Storage/Invariants.fs"
+        }
+      ],
+      "updatedAt": "2026-11-30T07:03:01Z",
+      "telemetryExecutionIds": [
+        "EXE-20261129T091239383Z-464b4481"
+      ],
+      "latestCheckpoint": {
+        "id": "a082d15e2b7f3f91a9612f64",
+        "recordedAt": "2026-11-30T06:55:55Z",
+        "executionId": "EXE-20261129T091239383Z-464b4481",
+        "repository": "summa",
+        "branch": "claude/summa-sum3-property-failure-tests",
+        "commit": "c418e543340a1fd15531c05718c24085bed061bb",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/summa"
+        },
+        "remoteBranch": "claude/summa-sum3-property-failure-tests",
+        "remoteCommit": "c418e543340a1fd15531c05718c24085bed061bb",
+        "summary": "SUM3-042 properties and SUM3-043 failure injection committed and pushed; 3 defects fixed; dotnet 687/687",
+        "nextAction": "SUM2-032 scenario tests, gap analysis, CURRENT-STATE/HANDOFF, draft PR",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-11-30T07:03:01Z",
+      "conclusion": "SUM3-042, SUM3-043 and SUM2-032 proven; 3 defects fixed; dotnet 707/707"
     }
   ]
 }

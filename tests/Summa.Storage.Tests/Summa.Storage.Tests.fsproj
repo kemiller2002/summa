@@ -26,6 +26,11 @@
     <Compile Include="ArtifactsTests.fs" />
     <Compile Include="OperationalSafetyTests.fs" />
     <Compile Include="InvoiceExportTests.fs" />
+    <Compile Include="Generators.fs" />
+    <Compile Include="LedgerPropertyTests.fs" />
+    <Compile Include="ReceivablePropertyTests.fs" />
+    <Compile Include="FailureInjectionTests.fs" />
+    <Compile Include="ScenarioTests.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -35,6 +40,7 @@
 
   <ItemGroup>
     <PackageReference Include="EchelonFoundry.Arca.Core" />
+    <PackageReference Include="FsCheck" />
     <PackageReference Include="Microsoft.NET.Test.Sdk" />
     <PackageReference Include="xunit" />
     <PackageReference Include="xunit.runner.visualstudio" />

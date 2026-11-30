@@ -19,6 +19,7 @@ Captured 2026-10-08 (WI-0016) from the missing and partial rows of [`implementat
 | 13 | WI-0029 | Summa 13: operational safety - API contracts, observability, structured logging, correlation ids, sensitive data and secrets, import/export safety, deterministic calculations, time zones, outages and idempotent integrations, retention (SUM3-011, SUM3-016..018, SUM3-022..029, SUM3-031..035, INV-OPS, INV-FAIL, INV-SEC, INV-PERF, INV-EXP, INV-FX, INV-INTL, INV-ACC, INV-REC, INV-SET, INV-DATA, INV-CON, INV-ARCH) | WI-0020 |
 | 14 | WI-0030 | Summa 14: v0.4 product UI on Limen/Forma - dashboard, invoices, receivables, payments, follow-up, ledger, reports, period close, CPA workspace, work queue (SUM4-001..041, INV-UI, INV-A11Y) | WI-0027 and WI-0028 |
 | 15 | WI-0031 | Summa 15: data export and escape hatch, v0.2 scenario tests, property, invariant and failure-injection tests (SUM1-020, SUM2-032, SUM3-042, SUM3-043, SUM0-001, SUM0-050) | WI-0022, WI-0027 and WI-0029 |
+| 15a | WI-0058 | Summa 15a: property and invariant tests, failure injection and v0.2 scenario tests (SUM2-032, SUM3-042, SUM3-043), split from WI-0031 | WI-0031's dependencies |
 
 The backlog itself lives in `.ros/work/queue.json` and is managed only through the Praxis CLI. This table is a readable snapshot from when the slices were captured.
 

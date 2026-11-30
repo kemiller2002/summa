@@ -28,6 +28,8 @@
 
   <ItemGroup Label="Test">
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
+    <!-- Tests only: property-based tests of the accounting invariants (SUM3-042) and generated fault sequences (SUM3-043). -->
+    <PackageVersion Include="FsCheck" Version="3.1.0" />
     <!-- Tests only: validates .echelon/routes.json against Limen's contract/routes.schema.json. -->
     <PackageVersion Include="JsonSchema.Net" Version="9.2.2" />
     <PackageVersion Include="xunit" Version="2.9.2" />

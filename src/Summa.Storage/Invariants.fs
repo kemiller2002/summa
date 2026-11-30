@@ -27,8 +27,8 @@ let private entryRules (ledger: Ledger) =
     [ for KeyValue(id, e) in ledger.Entries do
           match e.Lines |> List.map (fun l -> (amountOf l.Side).Currency) |> List.distinct with
           | [ currency ] ->
-              let debits, credits = totals currency e.Lines
-              if debits <> credits then violation "posted-entry-balances" id $"debits {debits} and credits {credits} differ"
+              let debits, credits = exactTotals e.Lines
+              if debits <> credits then violation "posted-entry-balances" id $"debits {debits} and credits {credits} minor units of {currency} differ"
           | [] -> violation "posted-entry-balances" id "the entry has no lines"
           | _ -> violation "posted-entry-balances" id "the entry mixes currencies"
 
@@ -91,6 +91,19 @@ let private invoiceRules (r: Receivables) =
           | _ -> ()
 
           if (outstanding r i).Minor < 0L then violation "no-negative-receivable" id $"it is overpaid by {subtract (amountPaid r i) i.Total}"
+      // An entry posted for an invoice that is not in the books is half of
+      // an issue: a receivable no invoice owes (SUM3-043).
+      for KeyValue(id, e) in books.Ledger.Entries do
+          match e.Reference with
+          | Some { Kind = "invoice"; Id = invoice } when not (books.Invoices.ContainsKey invoice) ->
+              violation "entries-name-their-invoice" id $"it was posted for invoice {invoice}, which is not issued"
+          | _ -> ()
+      // A receivable obligation exists only for an issued invoice.
+      let owned = books.Invoices |> Map.toList |> List.map (fun (_, i) -> i.ObligationId) |> Set.ofList
+
+      for KeyValue(id, o) in books.Obligations do
+          if o.Kind = Receivable && not (owned.Contains id) then
+              violation "obligations-belong-to-invoices" id $"no issued invoice owns it ({o.Source})"
       for number, invoices in books.Invoices |> Map.toList |> List.groupBy (fun (_, i) -> i.Number) do
           if invoices.Length > 1 then violation "unique-invoice-numbers" number $"{invoices.Length} invoices share it" ]
 
