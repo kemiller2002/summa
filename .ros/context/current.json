@@ -4,7 +4,7 @@
   "repository": "summa",
   "actor": "anthropic/claude-code",
   "startedAt": "2026-09-14T07:34:52.559Z",
-  "updatedAt": "2026-11-30T07:13:57Z",
+  "updatedAt": "2026-11-30T07:13:57.0000000\u002B00:00",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -813,7 +813,7 @@
         },
         "remoteBranch": "chore/ordo-1.5.0",
         "remoteCommit": "58430a7029e881446db9da9a903fae6985e9ec8a",
-        "summary": "conditor upgrade --current to echelon-current 1.2.0 (Ordo 1.4.2 -> 1.5.0) committed and pushed; local checks passed",
+        "summary": "conditor upgrade --current to echelon-current 1.2.0 (Ordo 1.4.2 -\u003E 1.5.0) committed and pushed; local checks passed",
         "nextAction": "Open the PR, get CI green and merge",
         "verification": {
           "status": "verified",
@@ -1594,7 +1594,7 @@
         },
         "remoteBranch": "feat/wi-0030-slice5",
         "remoteCommit": "46c0f3bd0473af782c2cc6b9266bb6e240689158",
-        "summary": "Slice 5: work queue, follow-up, payments inbox and CPA workspace; the application's screens are complete",
+        "summary": "Slice 5: work queue, follow-up, payments inbox and CPA workspace; the application\u0027s screens are complete",
         "nextAction": "Complete WI-0030; WI-0044 carries the v0.4 requirements still open",
         "verification": {
           "status": "verified",
@@ -1700,8 +1700,8 @@
         },
         "remoteBranch": "feat/wi-0041-app-links",
         "remoteCommit": "1984b3f623f39853d87d26f0b643c0b5d09aac6c",
-        "summary": "Route model, inventory and requirements merged (#43); deep links wired into the accounting application's screens with browser tests",
-        "nextAction": "Complete WI-0041; WI-0043 carries deep links for WI-0030's new screens and for sign-in",
+        "summary": "Route model, inventory and requirements merged (#43); deep links wired into the accounting application\u0027s screens with browser tests",
+        "nextAction": "Complete WI-0041; WI-0043 carries deep links for WI-0030\u0027s new screens and for sign-in",
         "verification": {
           "status": "verified",
           "mechanism": "git-remote-observation"
@@ -1875,7 +1875,7 @@
         },
         "remoteBranch": "feat/wi-0035-sign-in",
         "remoteCommit": "eccab4d44ef0262ad419d0f68f177c347d1d4b2f",
-        "summary": "Sign-in through Fides' client over Limen requests: engine states, summa.host pack, actor github:<id>, token provider for Arca (DF-SUMMA-2026-0013)",
+        "summary": "Sign-in through Fides\u0027 client over Limen requests: engine states, summa.host pack, actor github:\u003Cid\u003E, token provider for Arca (DF-SUMMA-2026-0013)",
         "nextAction": "Complete WI-0035 after CI; then WI-0043 carries the return target across the GitHub round trip",
         "verification": {
           "status": "verified",
@@ -2325,7 +2325,7 @@
         "EXE-20261013T092158480Z-a1b3e67c"
       ],
       "completedAt": "2026-10-13T09:24:09Z",
-      "conclusion": "Books founded on GitHub start with their chart as the organization's own records (DF-SUMMA-2026-0024); escaped from WI-0037 (PR #53). Red first: the end-to-end test failed at 'account 1000' with the old founding. 501 .NET tests pass; the browser end-to-end test runs in CI."
+      "conclusion": "Books founded on GitHub start with their chart as the organization\u0027s own records (DF-SUMMA-2026-0024); escaped from WI-0037 (PR #53). Red first: the end-to-end test failed at \u0027account 1000\u0027 with the old founding. 501 .NET tests pass; the browser end-to-end test runs in CI."
     },
     {
       "id": "WI-0049",
@@ -2347,7 +2347,7 @@
         "EXE-20261013T105534706Z-8256bebc"
       ],
       "completedAt": "2026-10-13T10:58:43Z",
-      "conclusion": "Index of measurement baseline sources: Praxis records, telemetry, PR and CI history, capability adoption commits (each verified to exist), and what is missing; a test keeps it in step with Conditor's selection. Research was done 09:25-10:00Z while PRs #67 and #68 ran CI, overlapping WI-0048/WI-0029."
+      "conclusion": "Index of measurement baseline sources: Praxis records, telemetry, PR and CI history, capability adoption commits (each verified to exist), and what is missing; a test keeps it in step with Conditor\u0027s selection. Research was done 09:25-10:00Z while PRs #67 and #68 ran CI, overlapping WI-0048/WI-0029."
     },
     {
       "id": "WI-0050",
@@ -2474,6 +2474,60 @@
       "completedAt": "2026-10-18T01:10:06.000Z"
     },
     {
+      "id": "GH-90",
+      "type": "task",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "tests/browser/ui-conformance.spec.js"
+        },
+        {
+          "type": "tests",
+          "path": "tests/browser/ui-conformance-helpers.js"
+        },
+        {
+          "type": "requirements",
+          "path": "docs/requirements/SUMMA-UI-CONFORMANCE.md"
+        },
+        {
+          "type": "ui-conformance",
+          "path": "docs/measurement/ui-conformance/GH-90/evidence.json"
+        },
+        {
+          "type": "test-report",
+          "path": "docs/measurement/ui-conformance/GH-90/README.md"
+        }
+      ],
+      "updatedAt": "2026-10-18T12:30:58.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261018T071903931Z-5035a47a"
+      ],
+      "latestCheckpoint": {
+        "id": "c168ef6e29573524f5005e5d",
+        "recordedAt": "2026-10-18T12:30:48.000Z",
+        "executionId": "EXE-20261018T071903931Z-5035a47a",
+        "stepId": "STEP-20261018T073424000Z-777b3494",
+        "repository": "summa",
+        "branch": "codex/summa-layout-action-090",
+        "commit": "054ea2106188cbe9a856dc7e8ea9f8ff8bdbe2db",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/summa.git"
+        },
+        "remoteBranch": "codex/summa-layout-action-090",
+        "remoteCommit": "054ea2106188cbe9a856dc7e8ea9f8ff8bdbe2db",
+        "summary": "Summa UI conformance 1.0.0 adoption and evidence are complete; focused and full local validation and exact-head PR checks passed.",
+        "nextAction": "Complete GH-90, build registries, validate Praxis state, push the final state, and verify the new exact-head checks.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-10-18T12:30:58.000Z"
+    },
+    {
       "id": "WI-0053",
       "type": "task",
       "state": "complete",
@@ -2512,7 +2566,7 @@
           "mechanism": "git-remote-observation"
         }
       },
-      "blockReason": "Waiting on Aegis 2.0.1: Aegis 2.0.0 requires FSharp.Core >= 11.0.101, causing NU1109 restore failure",
+      "blockReason": "Waiting on Aegis 2.0.1: Aegis 2.0.0 requires FSharp.Core \u003E= 11.0.101, causing NU1109 restore failure",
       "completedAt": "2026-11-25T13:05:00.000Z",
       "conclusion": "Aegis pin and foundations.json retargeted to 2.0.1 and pushed; build clean, 667 tests passed, foundations verify passed"
     },
