@@ -39,14 +39,17 @@ let private trialBalances (ledger: Ledger) =
     let total side = sides |> List.filter (fst >> (=) side) |> List.sumBy snd
     total DebitNormal = total CreditNormal
 
-let private assertSound (ledger: Ledger) =
+let private assertSoundBooks (books: Books) =
+    let ledger = books.Ledger
     let d, c = ledgerTotals ledger
     if d <> c then failwith $"the ledger's debits {d} and credits {c} differ"
     if not (trialBalances ledger) then failwith "the trial balance does not balance"
 
-    match Invariants.check (start (openBooks ledger)) with
+    match Invariants.check (start books) with
     | [] -> ()
     | violations -> failwith $"%A{violations}"
+
+let private assertSound (ledger: Ledger) = assertSoundBooks (openBooks ledger)
 
 let private postAll (drafts: EntryDraft list) =
     drafts
@@ -122,7 +125,7 @@ let ``every issued invoice adds up, posts exactly its total, and a refused one c
             let r = start issued
             Assert.Equal(invoice.Total, outstanding r invoice)
             Assert.Equal(invoice.Total, balance issued.Ledger "USD" lastDay "ar")
-            assertSound issued.Ledger
+            assertSoundBooks issued
             Assert.Empty(Invariants.check r)
             // Issuing the same draft again returns the same invoice and changes nothing.
             let again, same = issue ledgerContext request issued |> ok
