@@ -167,11 +167,15 @@ let private sourceOf (accounts: ReceivableAccounts) (r: Receivables) (source: Cr
     | FromDeposit id -> r.Deposits.TryFind id |> Option.map (fun d -> d.CustomerId, d.Amount, accounts.CustomerDeposits)
     | FromCreditMemo id -> r.CreditMemos.TryFind id |> Option.map (fun m -> m.CustomerId, m.Amount, accounts.CustomerCredits)
 
-/// What a credit, deposit or credit memo still holds.
+/// What a credit, deposit or credit memo still holds. A credit from a
+/// payment that was reversed holds nothing: the reversal already took its
+/// money back out of Customer Credits (SUM3-042).
 let remaining (r: Receivables) (source: CreditSource) : Money option =
     let original =
         match source with
-        | FromCredit id -> r.Credits.TryFind id |> Option.map _.Amount
+        | FromCredit id ->
+            r.Credits.TryFind id
+            |> Option.map (fun c -> if r.Reversals.ContainsKey c.SourcePaymentId then zero c.Amount.Currency else c.Amount)
         | FromDeposit id -> r.Deposits.TryFind id |> Option.map _.Amount
         | FromCreditMemo id -> r.CreditMemos.TryFind id |> Option.map _.Amount
 
