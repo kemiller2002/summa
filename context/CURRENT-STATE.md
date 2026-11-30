@@ -23,9 +23,9 @@ Updated 2026-11-30 (WI-0058: property, failure-injection and scenario tests).
 
 - Coverage is tracked row by row in
   `docs/requirements/implementation-gap-analysis.md` (counts enforced by
-  `tests/Summa.Tests/GapAnalysisTests.fs`): 195 tested, 39 partial, 1 missing
-  of 235 (SUM0-050, still in WI-0031).
-- `dotnet test Summa.sln`: 707 tests pass (Contracts 64, Summa 199, Storage
+  `tests/Summa.Tests/GapAnalysisTests.fs`): 196 tested, 39 partial, 0 missing
+  of 235 (SUM0-050 closed by WI-0059).
+- `dotnet test Summa.sln`: 716 tests pass (Contracts 64, Summa 208, Storage
   191, Web 253). The Web suite needs `npm ci` first for the pinned
   `@echelon-foundry` packages.
 - WI-0058 added FsCheck (tests only) with property tests of the accounting
@@ -38,7 +38,7 @@ Updated 2026-11-30 (WI-0058: property, failure-injection and scenario tests).
 ## Active work
 
 Open items: WI-0029 (operational safety remainder), WI-0031 (export and
-escape hatch, SUM1-020, SUM0-001, SUM0-050), WI-0036 (live end-to-end check
+escape hatch, SUM1-020, SUM0-001), WI-0036 (live end-to-end check
 against a real Fides deployment and data repository), WI-0044 (v0.4 UI
 remainder) and WI-0051 (local books encrypted at rest).
 
