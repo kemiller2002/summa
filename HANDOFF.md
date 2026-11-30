@@ -10,7 +10,7 @@ Echelon foundation stack, under Praxis.
 - See [`context/CURRENT-STATE.md`](context/CURRENT-STATE.md) and
   [`context/ARCHITECTURE.md`](context/ARCHITECTURE.md). Coverage is in
   [`docs/requirements/implementation-gap-analysis.md`](docs/requirements/implementation-gap-analysis.md):
-  196 tested, 39 partial, 0 missing of 235.
+  195 tested, 40 partial, 0 missing of 235.
 - WI-0059 (2026-11-30): SUM0-050 requirement precedence as the pure F#
   `Summa.Ledger.Precedence` (`PrecedenceTests`, 9 tests). It reports a conflict
   and stops; it does not infer which constraints a requirement violates.
